@@ -1,3 +1,14 @@
-# Release Notes x 2022-05-04
-## Project rafaelaraujo-ezops/test
-**commit:** [776196ca1599192fa623e3bc1ca102efc0411d97](https://github.com/rafaelaraujo-ezops/test/commit/776196ca1599192fa623e3bc1ca102efc0411d97)
+**[rafael]** : test changelog 
+**[rafael]** : Merge branch 'master' of https://github.com/rafaelaraujo-ezops/test 
+**[rafael]** : test changelog 
+**[rafaelaraujo-ezops]** : Apply automatic changes 
+**[rafael]** : Merge branch 'master' of https://github.com/rafaelaraujo-ezops/test 
+**[rafael]** : test changelog 
+**[rafaelaraujo-ezops]** : Apply automatic changes 
+**[rafael]** : Merge branch 'master' of https://github.com/rafaelaraujo-ezops/test 
+**[rafael]** : test changelog 
+**[rafaelaraujo-ezops]** : Apply automatic changes 
+**[rafael]** : Merge branch 'master' of https://github.com/rafaelaraujo-ezops/test 
+**[rafael]** : test changelog 
+**[rafaelaraujo-ezops]** : Apply automatic changes 
+**[rafael]** : test changelog 
