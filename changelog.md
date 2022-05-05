@@ -1,6 +1,6 @@
-# Release Notes Thu May  5 16:00:46 UTC 2022
+# Release Notes Thu May  5 16:21:01 UTC 2022
 ## Project: core-api
-**commit:** [a25c4ba671a13e43a4aadc445cfec652e34da7a6](https://github.com/rafaelaraujo-ezops/test/commit/a25c4ba671a13e43a4aadc445cfec652e34da7a6)
+**commit:** [5057d0c6dfeceb28ccc050fde656b8bc4fa63b6e](https://github.com/rafaelaraujo-ezops/test/commit/5057d0c6dfeceb28ccc050fde656b8bc4fa63b6e)
 ### Features
 ### Fixes
 ### Styles
